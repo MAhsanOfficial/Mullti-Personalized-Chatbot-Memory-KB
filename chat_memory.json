@@ -1,0 +1,28 @@
+{
+  "OpenAI Academy": [],
+  "Ibex": [
+    {
+      "user": "what is ibex",
+      "assistant": "We are an elite CX (Customer Experience) outsourcer, partnering with startups, scale-ups, and blue-chip companies globally."
+    },
+    {
+      "user": "please give me deep answer in ibex",
+      "assistant": "We are an elite CX outsourcer, meaning we design, build, and manage world-class customer experiences for startups, scale-ups, and blue-chip companies. We handle various customer interactions – from support to sales – ensuring our partners can focus on their core business while we drive customer loyalty and growth."
+    },
+    {
+      "user": "what was my last question",
+      "assistant": "Your last question was: \"please give me deep answer in ibex\"."
+    }
+  ],
+  "Karachi University": [
+    {
+      "user": "what is Karachi University",
+      "assistant": "Karachi University is unarguably the most renowned academic institution of Pakistan, established in 1951 to meet the country's need for higher education and research."
+    },
+    {
+      "user": "what was my last question",
+      "assistant": "Your last question was \"what is Karachi University\"."
+    }
+  ],
+  "Systems Limited": []
+}
